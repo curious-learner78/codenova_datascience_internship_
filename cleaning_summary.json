@@ -1,0 +1,32 @@
+{
+  "before": {
+    "stage": "before",
+    "rows": 12575,
+    "cols": 11,
+    "duplicate_rows": 0,
+    "total_missing_cells": 7229,
+    "columns_with_missing": {
+      "Item": 1213,
+      "Price Per Unit": 609,
+      "Quantity": 604,
+      "Total Spent": 604,
+      "Discount Applied": 4199
+    }
+  },
+  "after": {
+    "stage": "after",
+    "rows": 12575,
+    "cols": 13,
+    "duplicate_rows": 0,
+    "total_missing_cells": 0,
+    "columns_with_missing": {}
+  },
+  "decisions": {
+    "exact_duplicates_removed": 0,
+    "recovered_total_spent_rows": 0,
+    "recovered_price_per_unit_rows": 609,
+    "recovered_quantity_rows": 0,
+    "flagged_math_mismatch_rows": 0,
+    "flagged_non_positive_rows": 0
+  }
+}
