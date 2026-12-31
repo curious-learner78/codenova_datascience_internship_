@@ -1,0 +1,32 @@
+{
+  "source_file": "cleaned_data.csv",
+  "test_1_welch_t_and_mann_whitney": {
+    "h0": "Mean total_spent is equal for In-Store and Online.",
+    "h1": "Mean total_spent differs between In-Store and Online.",
+    "in_store": {
+      "n": 6221,
+      "mean": 127.82076836521459,
+      "median": 108.5
+    },
+    "online": {
+      "n": 6354,
+      "mean": 129.43531633616618,
+      "median": 108.5
+    },
+    "welch_t_stat": -0.9779983369373845,
+    "welch_p_value": 0.32809397194879864,
+    "mann_whitney_u": 19529430.0,
+    "mann_whitney_p_value": 0.24884270378279005,
+    "cohens_d": -0.017443687927192246,
+    "interpretation": "Fail to reject H0: no statistically significant difference in mean total_spent between In-Store and Online."
+  },
+  "test_2_chi_square": {
+    "h0": "discount_applied and location are independent.",
+    "h1": "discount_applied and location are associated.",
+    "chi2_stat": 0.6157117197570592,
+    "dof": 2,
+    "p_value": 0.7350212564270818,
+    "min_expected_count": 2056.5166600397615,
+    "interpretation": "Fail to reject H0: no statistically significant association between discount_applied and location."
+  }
+}
