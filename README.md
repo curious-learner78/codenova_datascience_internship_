@@ -1,14 +1,19 @@
 # CodeNova Virtual Internship — Data Science (Month 1)
 
-End-to-end data cleaning and statistical hypothesis testing workflow using the Kaggle **Retail Store Sales: Dirty for Data Cleaning** dataset (`retail_store_sales.csv`, 12,575 rows × 11 raw columns).
+End-to-end data cleaning, statistical hypothesis testing, interactive storytelling, and stakeholder predictive modeling workflow using the Kaggle **Retail Store Sales: Dirty for Data Cleaning** dataset (`retail_store_sales.csv`, 12,575 rows × 11 raw columns).
 
 ## Repository Structure
-- `README.md` — Project overview, audit metrics, and statistical takeaways
+- `README.md` — Project overview, audit metrics, statistical takeaways, story link, and predictive summary
 - `task1_cleaning/task1_cleaning.py` — Data audit, cleaning, math reconciliation, and export script
 - `task1_cleaning/cleaning_summary.json` — Before/after counts and cleaning decision logs
 - `task1_cleaning/cleaned_data.csv` — Cleaned dataset (12,575 rows × 13 columns)
 - `task2_hypothesis/task2_hypothesis_test.py` — Welch's t-test, Mann-Whitney U, and Chi-square script
 - `task2_hypothesis/hypothesis_results.json` — Exported hypothesis testing results
+- `task3_story/build_story.py` — Interactive Plotly story generator script
+- `task3_story/retail_data_story.html` — Standalone interactive story with Location & Discount filters
+- `task4_predictive_report/predict_spend.py` — Random Forest baseline training & evaluation script
+- `task4_predictive_report/metrics.json` — Exported MAE, RMSE, R², and feature list
+- `task4_predictive_report/stakeholder_report.md` — Executive summary, implications, and recommendations
 
 ## Task 1: Data Cleaning Case Study
 | Metric | Before | After |
@@ -31,4 +36,12 @@ End-to-end data cleaning and statistical hypothesis testing workflow using the K
    - **Test:** Chi-square test of independence (`dof = 2`, min expected count `2,056.5`).
    - **Results:** `chi2 = 0.616`, `p = 0.735`.
    - **Takeaway:** Fail to reject $H_0$ — discount usage does not show a statistically significant association with location.
-  
+
+## Task 3: Interactive Data Story (Optional — Letter of Recognition)
+- **Deliverables:** `task3_story/build_story.py` and `task3_story/retail_data_story.html`.
+- **Controls & Narrative:** Interactive **Location** buttons (`All`, `In-Store`, `Online`) and **Discount** dropdown filter paired with a guided narrative on channel parity and discount usage.
+- **Live URL (if GitHub Pages enabled):** `https://<your-username>.github.io/<repo-name>/task3_story/retail_data_story.html`
+
+## Task 4: Predictive Report for a Stakeholder (Optional — Letter of Recognition)
+- **Deliverables:** `task4_predictive_report/predict_spend.py`, `task4_predictive_report/metrics.json`, and `task4_predictive_report/stakeholder_report.md`.
+- **Summary:** Random Forest baseline predicting `total_spent` with logged MAE, RMSE, and R², plus business implications and recommendations (replace `<MAE>`, `<RMSE>`, and `<R²>` with your run's values from `metrics.json` once executed).
